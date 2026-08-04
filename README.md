@@ -188,11 +188,4 @@ The objective of this project is to demonstrate how **Power BI** transforms raw 
 
 ---
 
-## ⭐ If you found this project useful, don't forget to Star ⭐ the repository!
-```markdown
-![Blinkit Dashboard](images/dashboard.png)
-```
 
----
-
-## ⭐ If you found this project useful, don't forget to Star ⭐ the repository!
