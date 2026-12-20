@@ -4,6 +4,24 @@ An interactive **Power BI dashboard** that transforms Blinkit's retail sales dat
 
 ---
 
+
+
+
+
+---
+
+## 📸 Dashboard Preview
+
+> Add your dashboard screenshot here.
+<img width="1105" height="615" alt="WhatsApp Image 2026-08-04 at 15 45 36" src="https://github.com/user-attachments/assets/20e64315-f62c-48e4-ba46-57beaa3bac4f" />
+
+```markdown
+![Blinkit Dashboard](images/dashboard.png)
+```
+
+---
+
+
 ## 🚀 Key Features
 
 ### 📈 Business KPIs
@@ -177,15 +195,5 @@ The objective of this project is to demonstrate how **Power BI** transforms raw 
 
 ---
 
-## 📸 Dashboard Preview
-
-> Add your dashboard screenshot here.
-<img width="1105" height="615" alt="WhatsApp Image 2026-08-04 at 15 45 36" src="https://github.com/user-attachments/assets/20e64315-f62c-48e4-ba46-57beaa3bac4f" />
-
-```markdown
-![Blinkit Dashboard](images/dashboard.png)
-```
-
----
 
 
